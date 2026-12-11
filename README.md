@@ -2,6 +2,10 @@
 
 A theme for Telegram Desktop in night blue, gold and ivory, with a moonlit sky (crescent moon, aurora, stars) as the chat background.
 
+![The moonlit sky used as the chat background](theme/background.jpg)
+
+The chat background that comes with the theme.
+
 The sky is a still picture here. A Telegram theme can only hold colours and one background picture, so nothing moves.
 
 ## What you need
